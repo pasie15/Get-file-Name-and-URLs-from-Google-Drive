@@ -1,0 +1,12 @@
+# Credentials
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+
+# CSV files
+*.csv
+.roomodes
+*.roo
